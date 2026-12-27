@@ -16,3 +16,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Knight_Rider_Spray-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/knightriderspray/)
 [![Pinterest](https://img.shields.io/badge/Pinterest-Knightriderspraypk-E60023?style=flat-square&logo=pinterest&logoColor=white)](https://www.pinterest.com/Knightriderspraypk)
 ![KnightRiderSprayPK's GitHub stats](https://github-readme-stats.vercel.app/api?username=knightriderspraypk&show_icons=true&theme=radical)
+
+- Helpful tool: [Condom Size Calculator](https://knightriderspray.pk/condom-size-calculator/) — find your nominal width in mm and inches.
+
